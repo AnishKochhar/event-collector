@@ -1,0 +1,9 @@
+/.history/
+/venv/
+.notes.txt
+.env
+main.py
+seed.py
+oldindex.py
+.vercel
+.vscode
